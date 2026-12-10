@@ -1,0 +1,8 @@
+[{
+  "modid": "is_it_verity",
+  "name": "is it verity? (1.12.2 port, Verity block only)",
+  "description": "Port of the Verity block from 'is it verity?' by breadbb / mrTickles / genizy (MIT).",
+  "version": "1.0",
+  "mcversion": "1.12.2",
+  "authorList": ["breadbb / mrTickles / genizy (original)", "1.12.2 port"]
+}]

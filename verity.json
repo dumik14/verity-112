@@ -1,0 +1,16 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "is_it_verity:verity_sphere.obj",
+    "textures": {
+      "#verity": "is_it_verity:blocks/verity",
+      "particle": "is_it_verity:blocks/verity"
+    },
+    "transform": "forge:default-block",
+    "custom": { "flip-v": true }
+  },
+  "variants": {
+    "normal": [{}],
+    "inventory": [{}]
+  }
+}
